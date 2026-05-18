@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-weixin-api-compat-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test:api": "node scripts/smoke-test.js",
+    "test:standalone": "node scripts/standalone-test.js",
+    "weixin:login": "node src/custom-agent.js login",
+    "weixin:start": "node src/custom-agent.js start",
+    "weixin:send": "node src/custom-agent.js send"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
